@@ -17,7 +17,7 @@ $taskTrigger.EndBoundary = $nextRunTime.AddSeconds(15).ToString("s")
 $taskSettings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable -DeleteExpiredTaskAfter (New-TimeSpan -Seconds 1)
  
 # Define the unique identifier for the maintenance task
-$taskName = "SysHealthCheck"
+$taskName = "SeeYouIn5Minutes"
  
 try {
     # Unregister the task if it already exists to prevent errors
